@@ -1,0 +1,28 @@
+{
+  "n": 5,
+  "m": 3,
+  "k": 4,
+  "generators": [1, 2, 3, 4, 5],
+  "edges": [
+    {"u": 0, "v": 1, "coord": 0, "gen": 1, "color": 2},
+    {"u": 2, "v": 3, "coord": 0, "gen": 1, "color": 1},
+    {"u": 4, "v": 5, "coord": 0, "gen": 1, "color": 3},
+    {"u": 6, "v": 7, "coord": 0, "gen": 1, "color": 2},
+    {"u": 0, "v": 2, "coord": 1, "gen": 2, "color": 2},
+    {"u": 1, "v": 3, "coord": 1, "gen": 2, "color": 3},
+    {"u": 4, "v": 6, "coord": 1, "gen": 2, "color": 1},
+    {"u": 5, "v": 7, "coord": 1, "gen": 2, "color": 2},
+    {"u": 0, "v": 3, "coord": 2, "gen": 3, "color": 3},
+    {"u": 1, "v": 2, "coord": 2, "gen": 3, "color": 0},
+    {"u": 4, "v": 7, "coord": 2, "gen": 3, "color": 3},
+    {"u": 5, "v": 6, "coord": 2, "gen": 3, "color": 0},
+    {"u": 0, "v": 4, "coord": 3, "gen": 4, "color": 2},
+    {"u": 1, "v": 5, "coord": 3, "gen": 4, "color": 1},
+    {"u": 2, "v": 6, "coord": 3, "gen": 4, "color": 3},
+    {"u": 3, "v": 7, "coord": 3, "gen": 4, "color": 2},
+    {"u": 0, "v": 5, "coord": 4, "gen": 5, "color": 1},
+    {"u": 1, "v": 4, "coord": 4, "gen": 5, "color": 0},
+    {"u": 2, "v": 7, "coord": 4, "gen": 5, "color": 1},
+    {"u": 3, "v": 6, "coord": 4, "gen": 5, "color": 0}
+  ]
+}

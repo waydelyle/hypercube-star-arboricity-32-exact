@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.out
+*.exe
+.DS_Store
+*.tmp
+verify_sa_independent
+sa_flow_manifold
+sa_quotient_solver

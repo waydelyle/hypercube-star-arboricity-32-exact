@@ -1,0 +1,29 @@
+{
+  "title": "Thirty-Two Exact Hypercube Star Arboricity Values (sa(Q_11) = 7 Through Q_59), Settling Karisani-Mahmoodian-Sobhani Conjecture 1 for All 2 <= n <= 66",
+  "upload_type": "dataset",
+  "description": "Machine-verified Cayley-quotient star-forest decomposition witnesses establishing 32 exact star arboricity values sa(Q_n) of n-dimensional hypercubes Q_n beyond the Karisani, Mahmoodian, and Sobhani (2014) product baseline, comprising 19 independent odd dimensions (n = 11 and n = 19, 21, 23, 25, 27, 35, 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 57, 59) plus 13 even-dimensional corollaries (n = 22, 24, 26, 38, 40, 42, 46, 48, 50, 52, 54, 56, 58) following from KMS (2014) Theorem 1 and explicitly projected from Q_{n+1}. Together with sa(Q_1) = 1 handled separately and prior exact families, these results settle Karisani-Mahmoodian-Sobhani (2014) Conjecture 1 for all 2 <= n <= 66 (expanding verified coverage from n <= 10 to 2 <= n <= 66). As an explicit finite-range corollary, sa(Q_n) <= n/2 + floor(log_2 n) - 3 for all even n >= 64 (improving KMS 2014 Corollary 4 by 2, improving KMS 2014 Theorem 3 at 123 of 2,017 even n in [64, 4096], while recomputing the Cartesian-product bound directly from the new frontier improves KMS 2014 Theorem 3 at 819 of 2,017 even n in [64, 4096]; Wu and Peng (2026, DOI: 10.5281/zenodo.25697006) give an asymptotically stronger unrefereed bound for sufficiently large n around 6 billion+). Includes dual standalone verifiers (Python and C++20), full explicit graph expansions on Q_5, Q_6, Q_9, and Q_11, an archived RUP/DRAT UNSAT refutation control for Q_4 at k = 3, and hostile negative-control tests.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "keywords": [
+    "star arboricity",
+    "hypercube",
+    "graph decomposition",
+    "Karisani-Mahmoodian-Sobhani conjecture",
+    "quotient lifting",
+    "machine-verified witnesses"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25780300",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}
